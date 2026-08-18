@@ -1,0 +1,12 @@
+{
+  "name": "dsh-conversation-split",
+  "description": "Split one long conversation into focused child sessions",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-conversation-split",
+    "inject": []
+  },
+  "client": {
+    "platform": "web"
+  }
+}
